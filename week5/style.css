@@ -1,0 +1,63 @@
+body {
+  background-color: azure;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;  
+}
+
+h1 {
+  text-align: center;
+  color: yellow;  
+}
+
+blockquote {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background-color: chartreuse;
+}
+
+div ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  padding: 0.5em;
+  margin: 0;
+  justify-content: center;
+}
+
+.gambar {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px 20px;
+    background-color: #f5f5dc;
+}
+
+.gambar img {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border: 3px solid #8b6914;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.isi p:first-of-type::first-letter {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: #0000ff;
+    float: left;
+    line-height: 0.9;
+    margin-right: auto;
+    margin-top: auto;
+}
+
+.koleksi {
+  background-color: aquamarine;
+}
+
+.koleksi img {
+  margin: auto;
+  width: 23%;
+}
+.promo {
+  text-align: center;
+  color: red;
+}
